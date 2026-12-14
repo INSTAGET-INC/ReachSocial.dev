@@ -12,16 +12,16 @@
 
 **One API for social media data.**
 
-Get public profiles, posts, and feeds from Instagram, X, TikTok, YouTube, Facebook, and Reddit.
+Get public profiles, posts, feeds, transcripts, comments, and search results from Instagram, X, TikTok, YouTube, Facebook, and Reddit.
 Connect once and get JSON your app or AI agent can use.
 
-**Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account gets one API key for all 15 public APIs.
+**Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account can access 20 public APIs using a scoped API key.
 
 | Option | Price | Successful calls | Price per call | Discount vs Pay per Call |
 |---|---:|---:|---:|---:|
-| Starter | $10 | 1,000 | $0.01 | Same rate |
-| Growth | $50 | 10,000 | $0.005 | 50% |
-| Scale | $100 | 25,000 | $0.004 | 60% |
+| Starter | $10 | 2,500 | $0.004 | 60% |
+| Growth | $50 | 15,000 | $0.00333 | 66% |
+| Scale | $100 | 35,000 | $0.00286 | 71% |
 | Pay per Call | $0.01 | 1 | $0.01 | — |
 
 Prepaid packs accept card or native USDC on Base. Purchased credits never expire.

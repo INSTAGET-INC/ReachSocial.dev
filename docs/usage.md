@@ -6,7 +6,7 @@ Base URL: `https://reachsocial.dev`
 
 Open the [workspace](https://reachsocial.dev/app), enter your email, and paste
 the verification code on the same page. Save the API key when it appears.
-Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 15 public APIs.
+Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 20 public APIs.
 No wallet or card is required.
 
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
@@ -41,15 +41,14 @@ credits. After approving paid usage, set it to `1` for a single request.
 One successful call uses one credit, including a cache hit or a bounded feed.
 Invalid inputs, definite failures, and recovery consume no additional credit.
 
-The same key works across Instagram profile/post/feed/highlight, X profile/post/feed,
-TikTok profile/feed/video, YouTube channel/feed/video, Facebook profile, and Reddit post.
+Depending on its scopes, a key can access Instagram profiles, posts, feeds, highlights and comments, X profiles, posts and feeds, TikTok profiles, feeds, videos and comments, YouTube channels, feeds, videos and transcripts, Facebook profiles, and Reddit posts, search and comments.
 Private and on-hold services are excluded. Manage key scopes, limits, rotation,
 and revocation in the workspace.
 
 ## Credit packs and batches
 
-Buy Starter ($10 for 1,000 calls, $0.01/call), Growth ($50 for 10,000,
-$0.005/call, 50% off), or Scale ($100 for 25,000, $0.004/call, 60% off)
+Buy Starter ($10 for 2,500 calls, $0.004/call), Growth ($50 for 15,000,
+about $0.00333/call, 66% off), or Scale ($100 for 35,000, about $0.00286/call, 71% off)
 inside the workspace. Discounts are compared with Pay per Call at $0.01/call.
 Packs accept card or native USDC on Base. Card payments are
 processed by InstaGet. Purchased credit never expires; no automatic top-ups.
