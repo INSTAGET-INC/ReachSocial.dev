@@ -1,4 +1,4 @@
-# Publish only the reviewed tutorial and brand assets.
+# Publish only reviewed docs, the agent skill and brand assets.
 *
 !.gitignore
 !README.md
@@ -10,3 +10,7 @@ docs/*
 assets/*
 !assets/logo.svg
 !assets/logo-light.svg
+!/AGENTS.md
+!/skills/
+!/skills/reachsocial/
+!/skills/reachsocial/SKILL.md

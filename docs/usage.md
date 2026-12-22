@@ -12,6 +12,24 @@ No wallet or card is required.
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
 It needs HTTP tools and private credential storage. Never put keys in chat.
 
+## Use n8n
+
+1. Download a [workflow JSON](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial#workflows).
+   In n8n choose **Import from File** and edit **Edit inputs**. Start with one item.
+2. On the HTTP Request node select **Header Auth**. Save the name
+   `Authorization` and value `Bearer YOUR_API_KEY` in an n8n credential.
+   Keep secrets out of the workflow JSON.
+3. Click **Execute Workflow** and download the CSV or Markdown file.
+   Each successful request uses your free allowance. The templates stop
+   before spending purchased credits.
+4. If interrupted, retrieve the original key from **Generate request keys**.
+   Use account recovery below before restarting. A new run creates new keys.
+
+If you have installed the [ReachSocial node](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial#installation),
+enter only the key in **ReachSocial API**. Test with **Account → Get Balance**.
+Leave **Allow Paid Credits** off. **Account → Recover Request** takes the
+original key and retrieves the existing request.
+
 ## Use your API key
 
 Discover APIs and inputs with `GET /v1/services` and `GET /v1/services/{service_id}`.

@@ -30,12 +30,21 @@ at **0.01 USDC per successful call**, with no account or API key.
 
 [**Start free**](https://reachsocial.dev/app) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
 
+### Automate with n8n
+
+[Download five workflows](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.1.0/reachsocial-n8n-workflows.zip)
+or start with the [Instagram follower ranking CSV](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/instagram-competitor-tracker.json).
+These workflows use built-in n8n nodes and block spending purchased credits.
+See [setup and recovery](docs/usage.md#use-n8n) or explore the
+[ReachSocial community node](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial)
+for the full catalog, account balance and request recovery.
+
 ### Use ReachSocial with an agent
 
 Install the [ReachSocial skill](skills/reachsocial/SKILL.md) in a compatible agent:
 
 ```sh
-npx skills add artiehinz/ReachSocial.dev --skill reachsocial
+npx skills add INSTAGET-INC/ReachSocial.dev --skill reachsocial
 ```
 
 Then connect the server below. Try asking your agent to read five recent posts
