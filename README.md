@@ -32,17 +32,7 @@ at **0.01 USDC per successful call**, with no account or API key.
 
 ### Automate with n8n
 
-[Download five workflows](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.1.0/reachsocial-n8n-workflows.zip)
-or start with the [Instagram follower ranking CSV](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/instagram-competitor-tracker.json).
-These workflows use built-in n8n nodes and block spending purchased credits.
-For a first run, create a dedicated key in [Keys](https://reachsocial.dev/app#keys),
-open **Scopes & limits**, clear all and select **Instagram → Profile**.
-Import the JSON and use a Header Auth credential. The
-[workflow table](docs/usage.md#choose-a-workflow-and-scope) lists the
-single scope required by each template.
-See [setup and recovery](docs/usage.md#use-n8n) or explore the
-[ReachSocial community node](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial)
-for the full catalog, account balance and request recovery.
+Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download five workflows](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.1.0/reachsocial-n8n-workflows.zip) that use built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
 
 ### Use ReachSocial with an agent
 
