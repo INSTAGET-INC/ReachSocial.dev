@@ -14,21 +14,44 @@ It needs HTTP tools and private credential storage. Never put keys in chat.
 
 ## Use n8n
 
-1. Download a [workflow JSON](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial#workflows).
+1. Create a dedicated key in [Keys](https://reachsocial.dev/app#keys).
+   Open **Scopes & limits**, clear all and select the operation below.
+   Set a daily cap if needed. Both free and paid calls count toward the cap.
+2. Download a [workflow JSON](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial#workflows).
    In n8n choose **Import from File** and edit **Edit inputs**. Start with one item.
-2. On the HTTP Request node select **Header Auth**. Save the name
+3. On the HTTP Request node select **Header Auth**. Save the name
    `Authorization` and value `Bearer YOUR_API_KEY` in an n8n credential.
    Keep secrets out of the workflow JSON.
-3. Click **Execute Workflow** and download the CSV or Markdown file.
+4. Click **Execute Workflow** and download the CSV or Markdown file.
    Each successful request uses your free allowance. The templates stop
    before spending purchased credits.
-4. If interrupted, retrieve the original key from **Generate request keys**.
+5. If interrupted, retrieve the original key from **Generate request keys**.
    Use account recovery below before restarting. A new run creates new keys.
 
 If you have installed the [ReachSocial node](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial#installation),
 enter only the key in **ReachSocial API**. Test with **Account → Get Balance**.
 Leave **Allow Paid Credits** off. **Account → Recover Request** takes the
 original key and retrieves the existing request.
+
+### Choose a workflow and scope
+
+| Import JSON | Key scope | Output |
+| --- | --- | --- |
+| [Instagram Competitor Tracker](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/instagram-competitor-tracker.json) | `instagram.profile` | Profiles sorted by follower count |
+| [TikTok Viral Video Finder](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/tiktok-viral-video-finder.json) | `tiktok.feed` | Recent videos compared with the creator’s median |
+| [Reddit Lead Finder](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/reddit-lead-finder.json) | `reddit.search` | Public discussions for manual review |
+| [YouTube to SEO Blog Post](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/youtube-to-seo-blog-post.json) | `youtube.transcript` | Markdown draft with timestamped excerpts |
+| [UGC Campaign Performance](https://raw.githubusercontent.com/INSTAGET-INC/n8n-nodes-reachsocial/main/workflows/ugc-campaign-performance.json) | `instagram.post` | Engagement metrics for Instagram posts and reels |
+
+For the Instagram workflow, try one handle first. Check the CSV before adding
+more. Each new observation needs a fresh request key. A repeat run can consume
+another free call. Keep the original key for interrupted runs and use a
+credential scoped to the same API for recovery. For a mixed batch, the key
+must cover every operation in the batch.
+
+When rotating a key, update the saved n8n credential before resuming scheduled
+runs. Rotation preserves the key’s scopes, expiry and credit counters. Keep
+the new secret out of workflow exports, code and screenshots.
 
 ## Use your API key
 
