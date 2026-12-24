@@ -6,7 +6,7 @@ Base URL: `https://reachsocial.dev`
 
 Open the [workspace](https://reachsocial.dev/app), enter your email, and paste
 the verification code on the same page. Save the API key when it appears.
-Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 20 public APIs.
+Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 38 public APIs.
 No wallet or card is required.
 
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
@@ -62,7 +62,31 @@ credits. After approving paid usage, set it to `1` for a single request.
 One successful call uses one credit, including a cache hit or a bounded feed.
 Invalid inputs, definite failures, and recovery consume no additional credit.
 
-Depending on its scopes, a key can access Instagram profiles, posts, feeds, highlights and comments, X profiles, posts and feeds, TikTok profiles, feeds, videos and comments, YouTube channels, feeds, videos and transcripts, Facebook profiles, and Reddit posts, search and comments.
+Check the key's scopes against the [live catalog](https://reachsocial.dev/v1/services). Existing keys retain their previous scopes. Choose the additional operations when creating a new key.
+
+The following operations return one page in `data.items`. Use the exact input names below and send IDs as strings. If capacity runs out, wait for availability before making a new request. Recover any previous paid request with its original key.
+
+| Operation | Required fields |
+| --- | --- |
+| `bluesky.feed` | `handle` |
+| `bluesky.profile` | `handle` |
+| `bluesky.user_search` | `query` |
+| `pinterest.pin` | `id` |
+| `pinterest.profile` | `handle` |
+| `reddit.comment_search` | `query` |
+| `reddit.subreddit` | `community` |
+| `reddit.subreddit_comments` | `community` |
+| `reddit.subreddit_feed` | `community` |
+| `reddit.subreddit_rules` | `community` |
+| `threads.profile` | `handle` |
+| `twitch.team` | `slug` |
+| `twitch.videos` | `handle` |
+| `youtube.channel_search` | `channel`, `query` |
+| `youtube.comments` | `video` |
+| `youtube.hashtag` | `tag` |
+| `youtube.search` | `query` |
+| `youtube.suggestions` | `query` |
+
 Private and on-hold services are excluded. Manage key scopes, limits, rotation,
 and revocation in the workspace.
 
