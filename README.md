@@ -12,10 +12,10 @@
 
 **One API for social media data.**
 
-Get public profiles, posts, feeds, transcripts, comments, and search results from Instagram, X, TikTok, YouTube, Facebook, and Reddit.
+Get public profiles, posts, feeds, transcripts, comments, and search results from Instagram, X, TikTok, YouTube, Facebook, Reddit, Bluesky, Pinterest, Threads, and Twitch.
 Connect once and get JSON your app or AI agent can use.
 
-**Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account can access 20 public APIs using a scoped API key.
+**Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account can access 38 public APIs using a scoped API key.
 
 | Option | Price | Successful calls | Price per call | Discount vs Pay per Call |
 |---|---:|---:|---:|---:|

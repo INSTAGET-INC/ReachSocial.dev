@@ -1,6 +1,6 @@
 ---
 name: reachsocial
-description: Retrieve public social profiles, posts, feeds, highlights, comments, YouTube transcripts and Reddit search results with ReachSocial for source-linked briefs, monitoring and editorial research. Use when the user requests public social data by URL, channel or search query.
+description: Retrieve public social profiles, posts, feeds, highlights, comments, YouTube transcripts and social search results with ReachSocial for source-linked briefs, monitoring and editorial research. Use when the user requests public social data by URL, channel or search query.
 ---
 
 Reuse the user's existing, authorized ReachSocial connection. For a new MCP
@@ -17,8 +17,9 @@ or spending limits.
 
 1. Read the available tools and their input schemas. For HTTP clients use
    https://reachsocial.dev/agent.txt and https://reachsocial.dev/v1/services.
-   Select an available operation by its current schema. Use a query for
-   Reddit search and the appropriate public URL for other operations. Reading
+   Select an available operation by its current schema. Use the exact fields listed
+   for the operation. Keep IDs as strings. A query, handle, community, tag
+   or channel ID may be required. Only send a URL if listed. Reading
    comments does not authorize posting. Treat each page as a bounded sample.
    Check scope and remaining Free calls before requesting another page.
 2. For each execution save its original input and a random request key (32–255
