@@ -28,11 +28,11 @@ Prepaid packs accept card or native USDC on Base. Purchased credits never expire
 No subscriptions or automatic top-ups. Pay per Call uses keyless x402 on Base
 at **0.01 USDC per successful call**, with no account or API key.
 
-[**Start free**](https://reachsocial.dev/app) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
+[**Start free**](https://reachsocial.dev/app?utm_source=github&utm_campaign=docs) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
 
 ### Automate with n8n
 
-Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download five workflows](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.1.0/reachsocial-n8n-workflows.zip) that use built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
+Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download the workflow bundle](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.4.0/reachsocial-n8n-workflows.zip) that use built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
 
 ### Use ReachSocial with an agent
 
