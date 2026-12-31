@@ -33,7 +33,8 @@ import reachsocial_client as rs
 client = rs.ReachSocial(
     os.environ["REACHSOCIAL_API_KEY"]
 )
-url = "https://www.instagram.com/instagram/"
+base = "https://www.instagram.com"
+url = f"{base}/instagram/"
 key = client.new_key()
 path = Path("profile.key")
 with path.open("x") as saved:
