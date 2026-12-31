@@ -19,7 +19,10 @@ or spending limits.
    https://reachsocial.dev/agent.txt and https://reachsocial.dev/v1/services.
    Select an available operation by its current schema. Use the exact fields listed
    for the operation. Keep IDs as strings. A query, handle, community, tag
-   or channel ID may be required. Only send a URL if listed. Reading
+   or channel ID may be required. For TikTok collections, use the numeric user
+   ID. For comment replies, use the video ID and parent comment ID. For
+   trending videos, ask for a country if missing and send its two-letter
+   uppercase code. Only send a URL if listed. Reading
    comments does not authorize posting. Treat each page as a bounded sample.
    Check scope and remaining Free calls before requesting another page.
 2. For each execution save its original input and a random request key (32–255
