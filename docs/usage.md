@@ -6,7 +6,7 @@ Base URL: `https://reachsocial.dev`
 
 Open the [workspace](https://reachsocial.dev/app), enter your email, and paste
 the verification code on the same page. Save the API key when it appears.
-Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 38 public APIs.
+Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 42 public APIs.
 No wallet or card is required.
 
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
@@ -78,7 +78,11 @@ The following operations return one page in `data.items`. Use the exact input na
 | `reddit.subreddit_comments` | `community` |
 | `reddit.subreddit_feed` | `community` |
 | `reddit.subreddit_rules` | `community` |
+| `threads.media` | `handle` without @ |
 | `threads.profile` | `handle` |
+| `tiktok.collections` | `id` (numeric user ID) |
+| `tiktok.comment_replies` | `id` (video ID), `comment` (parent comment ID) |
+| `tiktok.trending_videos` | `country` (two uppercase letters, e.g. `JP`) |
 | `twitch.team` | `slug` |
 | `twitch.videos` | `handle` |
 | `youtube.channel_search` | `channel`, `query` |
