@@ -12,6 +12,61 @@ No wallet or card is required.
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
 It needs HTTP tools and private credential storage. Never put keys in chat.
 
+## Python SDK
+
+Requires Python 3.12 or later. Install the [alpha release on PyPI](https://pypi.org/project/reachsocial-client/0.1.0a1/) in your virtual environment.
+
+```sh
+python -m pip install reachsocial-client==0.1.0a1
+```
+
+[Create an API key](https://reachsocial.dev/app#keys) with Instagram Profile access.
+Set it privately as `REACHSOCIAL_API_KEY` and run the example in a private folder.
+Each successful lookup uses one free call. The SDK blocks paid credits by default.
+
+```python
+import os
+from pathlib import Path
+
+import reachsocial_client as rs
+
+client = rs.ReachSocial(
+    os.environ["REACHSOCIAL_API_KEY"]
+)
+base = "https://www.instagram.com"
+url = f"{base}/instagram/"
+key = client.new_key()
+path = Path("profile.key")
+with path.open("x") as saved:
+    saved.write(key)
+
+result = client.execute(
+    "instagram.profile",
+    {"url": url},
+    key=key,
+)
+print(result["status"])
+```
+
+If the request times out or remains pending, run this in the same folder with the original API key to recover the result at no extra cost.
+
+```python
+import os
+from pathlib import Path
+
+import reachsocial_client as rs
+
+client = rs.ReachSocial(
+    os.environ["REACHSOCIAL_API_KEY"]
+)
+key = Path("profile.key").read_text()
+result = client.recover(key)
+print(result["status"])
+```
+
+Keep `profile.key` private and out of version control. The example stops if the file already exists.
+Use a different filename for a new request and keep each key with its original input.
+
 ## Use n8n
 
 [Create a scoped key](https://reachsocial.dev/app#keys) for the APIs you need.
