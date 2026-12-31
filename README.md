@@ -30,6 +30,16 @@ at **0.01 USDC per successful call**, with no account or API key.
 
 [**Start free**](https://reachsocial.dev/app?utm_source=github&utm_campaign=docs) | [Available APIs](https://reachsocial.dev/catalog) | [Pricing](https://reachsocial.dev/pricing) | [API docs](https://reachsocial.dev/docs/api)
 
+### Install the Python SDK
+
+Requires Python 3.12 or later. Install the [alpha release on PyPI](https://pypi.org/project/reachsocial-client/0.1.0a1/) in your virtual environment.
+
+```sh
+python -m pip install reachsocial-client==0.1.0a1
+```
+
+[Fetch a public profile and recover a request](docs/usage.md#python-sdk) · [Copy the Python example](https://reachsocial.dev/docs/api#python-sdk)
+
 ### Automate with n8n
 
 Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download the workflow bundle](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.4.0/reachsocial-n8n-workflows.zip) that use built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
