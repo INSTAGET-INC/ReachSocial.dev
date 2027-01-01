@@ -6,6 +6,7 @@
 !docs/
 docs/*
 !docs/usage.md
+!docs/open-data.md
 !assets/
 assets/*
 !assets/logo.svg

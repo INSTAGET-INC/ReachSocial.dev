@@ -6,7 +6,7 @@ Base URL: `https://reachsocial.dev`
 
 Open the [workspace](https://reachsocial.dev/app), enter your email, and paste
 the verification code on the same page. Save the API key when it appears.
-Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 61 public APIs.
+Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 85 public APIs.
 No wallet or card is required.
 
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
@@ -73,6 +73,8 @@ Use a different filename for a new request and keep each key with its original i
 
 - **Community node** — On n8n Cloud, search for **ReachSocial** on the canvas. Ask an admin to enable **Verified Community Nodes** if needed. In self-hosted n8n, install [`n8n-nodes-reachsocial`](https://www.npmjs.com/package/n8n-nodes-reachsocial). Paste the key alone into **ReachSocial API** and test **Account → Get Balance**. Paid credits are off by default.
 - **Built-in workflows** — Import a JSON file below. In **Header Auth**, set `Authorization` to `Bearer YOUR_API_KEY`. Edit the inputs and run. These templates use free calls only.
+
+[See the 24 metadata operations and their inputs](open-data.md). Check live availability before creating a key.
 
 ### Choose a workflow and scope
 
