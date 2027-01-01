@@ -71,7 +71,7 @@ Use a different filename for a new request and keep each key with its original i
 
 [Create a scoped key](https://reachsocial.dev/app#keys) for the APIs you need.
 
-- **Community node** — In self-hosted n8n, install [`n8n-nodes-reachsocial`](https://www.npmjs.com/package/n8n-nodes-reachsocial). Paste the key alone into **ReachSocial API** and test **Account → Get Balance**. Paid credits are off by default.
+- **Community node** — On n8n Cloud, search for **ReachSocial** on the canvas. Ask an admin to enable **Verified Community Nodes** if needed. In self-hosted n8n, install [`n8n-nodes-reachsocial`](https://www.npmjs.com/package/n8n-nodes-reachsocial). Paste the key alone into **ReachSocial API** and test **Account → Get Balance**. Paid credits are off by default.
 - **Built-in workflows** — Import a JSON file below. In **Header Auth**, set `Authorization` to `Bearer YOUR_API_KEY`. Edit the inputs and run. These templates use free calls only.
 
 ### Choose a workflow and scope

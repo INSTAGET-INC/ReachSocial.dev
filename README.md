@@ -7,6 +7,7 @@
 
 # ReachSocial
 
+[![Verified on n8n Cloud](https://img.shields.io/badge/n8n_Cloud-verified-cc4535)](https://reachsocial.dev/integrations/n8n)
 [![Glama MCP connector](https://img.shields.io/badge/Glama-MCP%20connector-6D4AFF)](https://glama.ai/mcp/connectors/dev.reachsocial/reach-social-one-api-for-social-media-data)
 [![Official MCP Registry](https://img.shields.io/badge/MCP%20Registry-listed-0f766e)](https://registry.modelcontextprotocol.io/?q=dev.reachsocial%2Fsocial-data)
 
@@ -42,7 +43,9 @@ python -m pip install reachsocial-client==0.1.0a1
 
 ### Automate with n8n
 
-Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download the workflow bundle](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.4.0/reachsocial-n8n-workflows.zip) that use built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
+On n8n Cloud, select **+** on the canvas and search for **ReachSocial**. New actions may reach Cloud after npm. Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download the workflow bundle](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.6.0/reachsocial-n8n-workflows.zip) for five examples using built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
+
+[Download all 84 workflows](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.6.0/ReachSocial-n8n-84.zip). The full collection requires ReachSocial 0.6.0 or later.
 
 ### Use ReachSocial with an agent
 
