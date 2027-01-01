@@ -22,7 +22,10 @@ or spending limits.
    or channel ID may be required. For TikTok collections, use the numeric user
    ID. For comment replies, use the video ID and parent comment ID. For
    trending videos, ask for a country if missing and send its two-letter
-   uppercase code. Only send a URL if listed. Reading
+   uppercase code. Only send a URL if listed. For operations without
+   input fields, send an empty input object. For Threads posts take both handle
+   and code from the same URL. Reuse a cursor only with its original operation
+   and target. Each new page needs a new request key. Reading
    comments does not authorize posting. Treat each page as a bounded sample.
    Check scope and remaining Free calls before requesting another page.
 2. For each execution save its original input and a random request key (32–255

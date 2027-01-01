@@ -6,7 +6,7 @@ Base URL: `https://reachsocial.dev`
 
 Open the [workspace](https://reachsocial.dev/app), enter your email, and paste
 the verification code on the same page. Save the API key when it appears.
-Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 42 public APIs.
+Your email-verified ReachSocial account gets 100 free successful calls once, shared across all 54 public APIs.
 No wallet or card is required.
 
 To let an agent set this up, give it the [agent guide](https://reachsocial.dev/agent.txt).
@@ -125,19 +125,31 @@ The following operations return one page in `data.items`. Use the exact input na
 | --- | --- |
 | `bluesky.feed` | `handle` |
 | `bluesky.profile` | `handle` |
+| `bluesky.trending` | None. Send `{}` |
 | `bluesky.user_search` | `query` |
+| `instagram.location` | `id` |
+| `instagram.reels_audio` | `id` |
 | `pinterest.pin` | `id` |
 | `pinterest.profile` | `handle` |
+| `pinterest.user_boards` | `handle` |
 | `reddit.comment_search` | `query` |
-| `reddit.subreddit` | `community` |
+| `reddit.popular` | None. Send `{}` |
 | `reddit.subreddit_comments` | `community` |
 | `reddit.subreddit_feed` | `community` |
 | `reddit.subreddit_rules` | `community` |
+| `reddit.subreddit_search` | `query` |
+| `reddit.subreddit` | `community` |
+| `threads.feed` | `handle` |
 | `threads.media` | `handle` without @ |
+| `threads.post` | `handle`, `code` |
 | `threads.profile` | `handle` |
+| `threads.search` | `query` |
 | `tiktok.collections` | `id` (numeric user ID) |
 | `tiktok.comment_replies` | `id` (video ID), `comment` (parent comment ID) |
+| `tiktok.hashtag_search` | `query` |
+| `tiktok.trending_hashtags` | `country` |
 | `tiktok.trending_videos` | `country` (two uppercase letters, e.g. `JP`) |
+| `twitch.games` | None. Send `{}` |
 | `twitch.team` | `slug` |
 | `twitch.videos` | `handle` |
 | `youtube.channel_search` | `channel`, `query` |
@@ -145,6 +157,9 @@ The following operations return one page in `data.items`. Use the exact input na
 | `youtube.hashtag` | `tag` |
 | `youtube.search` | `query` |
 | `youtube.suggestions` | `query` |
+
+For Threads posts, take the handle and code from the same post URL.
+Instagram Reels by Audio returns references to Reels. It does not deliver audio.
 
 Private and on-hold services are excluded. Manage key scopes, limits, rotation,
 and revocation in the workspace.
