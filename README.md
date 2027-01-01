@@ -16,7 +16,7 @@
 Get public profiles, posts, feeds, transcripts, comments, and search results from Instagram, X, TikTok, YouTube, Facebook, Reddit, Bluesky, Pinterest, Threads, and Twitch.
 Connect once and get JSON your app or AI agent can use.
 
-**Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account can access 85 public APIs using a scoped API key.
+**Verify your email for 100 free successful calls, once.** No card or wallet needed. Your email-verified ReachSocial account can access 87 public APIs using a scoped API key.
 
 | Option | Price | Successful calls | Price per call | Discount vs Pay per Call |
 |---|---:|---:|---:|---:|
@@ -41,15 +41,19 @@ python -m pip install reachsocial-client==0.1.0a1
 
 [Fetch a public profile and recover a request](docs/usage.md#python-sdk) · [Copy the Python example](https://reachsocial.dev/docs/api#python-sdk)
 
+### Find a moment in a video
+
+Use `tiktok.transcript` with a numeric video ID as text or `youtube.chapters` with an 11-character video ID. Use `start_ms` to link back to the original video. [Inputs and examples](docs/usage.md).
+
 ### Research and readership
 
 [Explore 24 operations](docs/open-data.md) for research publications and audience trends. The live catalog determines availability.
 
 ### Automate with n8n
 
-On n8n Cloud, select **+** on the canvas and search for **ReachSocial**. New actions may reach Cloud after npm. Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download the workflow bundle](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.6.0/reachsocial-n8n-workflows.zip) for five examples using built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
+On n8n Cloud, select **+** on the canvas and search for **ReachSocial**. New actions may reach Cloud after npm. Install [n8n-nodes-reachsocial](https://www.npmjs.com/package/n8n-nodes-reachsocial) on self-hosted n8n or [download the workflow bundle](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.7.0/reachsocial-n8n-workflows.zip) for five examples using built-in nodes. [Setup and key scopes](docs/usage.md#use-n8n).
 
-[Download 84 workflows for v0.6.0](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.6.0/ReachSocial-n8n-84.zip). The 24 new actions require node 0.7.0.
+[Download 108 workflows for v0.7.0](https://github.com/INSTAGET-INC/n8n-nodes-reachsocial/releases/download/v0.7.0/ReachSocial-n8n-108.zip). The 24 research actions require node 0.7.0. For TikTok Transcript and YouTube Chapters, use REST or MCP until your installed node offers them.
 
 ### Use ReachSocial with an agent
 
